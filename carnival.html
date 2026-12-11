@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Carnival Webpage</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #253858;
+        }
+        h3 {
+            color: #253858;
+        }
+        .container {
+            width: 85%;
+            margin: auto;
+        }
+        .rides {
+            display: flex;
+            gap: 15px;
+        }
+        .ride {
+            width: 25%;
+            padding: 25px 10px;
+            color: white;
+            text-align: center;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        .ride:hover {
+            transform: scale(1.05);
+        }
+        .red {
+            background: linear-gradient(to right, #ff5964, #e94b70);
+        }
+        .blue {
+            background: linear-gradient(to right, #54a0ff, #3485df);
+        }
+        .green {
+            background: linear-gradient(to right, #55ef8b, #2ed573);
+        }
+        .yellow {
+            background: linear-gradient(to right, #feca57, #f6b93b);
+        }
+        .booths {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        button {
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            background-color: #54a0ff;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2e86de;
+        }
+        .games {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .game {
+            background-color: #f4f6f9;
+            padding: 15px;
+            width: 50%;
+            border-radius: 5px;
+        }
+        .bar {
+            background-color: #20bf6b;
+            height: 10px;
+            border-radius: 5px;
+        }
+        .leaderboard {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .player {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        .badge {
+            background-color: #feca57;
+            padding: 5px 10px;
+            border-radius: 10px;
+            font-size: 12px;
+        }
+        .stats {
+            display: flex;
+            gap: 15px;
+        }
+        .stat {
+            width: 25%;
+            padding: 20px 10px;
+            color: white;
+            text-align: center;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        .stat:hover {
+            transform: translateY(-5px);
+        }
+        p {
+            margin: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎡 Carnival Webpage</h1>
+        <h3>🎢 Carnival Rides</h3>
+        <div class="rides">
+            <div class="ride red">
+                <h3>Ferris Wheel</h3>
+                <p>Enjoy the ride!</p>
+            </div>
+            <div class="ride blue">
+                <h3>Roller Coaster</h3>
+                <p>Feel the speed!</p>
+            </div>
+            <div class="ride green">
+                <h3>Bumper Cars</h3>
+                <p>Have some fun!</p>
+            </div>
+            <div class="ride yellow">
+                <h3>Carousel</h3>
+                <p>Enjoy the music!</p>
+            </div>
+        </div>
+        <h3>🎯 Game Booths</h3>
+        <div class="booths">
+            <button>Ring Toss</button>
+            <button>Ball Throw</button>
+            <button>Duck Hunting</button>
+            <div class="games">
+                <div class="game">
+                    <h4>🎯 Ring Toss</h4>
+                    <div class="bar"></div>
+                    <p>Win amazing prizes!</p>
+                </div>
+                <div class="game">
+                    <h4>⚽ Ball Throw</h4>
+                    <div class="bar"></div>
+                    <p>Test your skills!</p>
+                </div>
+            </div>
+        </div>
+        <h3>🏆 Prize Leaderboard</h3>
+        <div class="leaderboard">
+            <div class="player">
+                <span>1. Sophia - Ring Toss Champion</span>
+                <span class="badge">Gold</span>
+            </div>
+            <div class="player">
+                <span>2. Liam - Ball Throw Winner</span>
+                <span class="badge">Silver</span>
+            </div>
+            <div class="player">
+                <span>3. Noah - Duck Game Winner</span>
+                <span class="badge">Bronze</span>
+            </div>
+        </div>
+        <h3>📊 Carnival Stats</h3>
+        <div class="stats">
+            <div class="stat red">
+                <h3>Rides Sold</h3>
+                <p>150</p>
+            </div>
+            <div class="stat blue">
+                <h3>Games Played</h3>
+                <p>200</p>
+            </div>
+            <div class="stat green">
+                <h3>Visitors Today</h3>
+                <p>500</p>
+            </div>
+            <div class="stat yellow">
+                <h3>Prizes Won</h3>
+                <p>250</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
